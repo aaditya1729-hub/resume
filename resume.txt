@@ -1,0 +1,69 @@
+                                       Aditya Patley
+                              7987728259 | aadityapatley@gmail.com | Linkedin | Github
+
+Education
+ National Institute of Technology Raipur                                                                     Raipur
+ Bachelor of Technology in Metallurgical and Materials Engineering                                      2021 – 2025
+ Maharishi Vidya Mandir                                                                                    Bilaspur
+ CBSE                                                                                                          2020
+
+Experience
+ FocusAnalyze                                                                              Feb 2025 – March 2025
+ Contract
+   • Led the development and integration of AI-driven task management features, enhancing user productivity and
+
+      efficiency.
+   • Designed and optimized smart scheduling algorithms using NLP and reinforcement learning.
+
+   • Utilized Docker, Prometheus, Grafana, and Node Exporter for containerization and monitoring
+
+
+
+Projects
+ Personal Blog Platform | Node.js, Express.js, EJS, MongoDB, Mongoose, RESTful APIs
+   • Built a dynamic blog app with full CRUD operations using RESTful routes and MongoDB for persistent storage.
+
+   • Used EJS for server-side rendering and implemented modular architecture with middleware for validation.
+
+   • Focused on clean code structure, route separation, and scalable backend design.
+
+
+ Developer Collaboration Platform | Node.js, Express, PostgreSQL, JWT, Redis
+   • Built a RESTful backend for a Q&A platform enabling users to post questions, answers, and upvote/downvote
+
+     content.
+   • Implemented secure JWT-based authentication with role-based access control and password hashing using bcrypt.
+
+
+
+    • Designed normalized PostgreSQL schema supporting tags, bookmarks, and user profiles with optimized joins and
+      indexes.
+    • Added search, filtering, and pagination to improve API usability and scalability.
+
+    • Deployed the API on Railway with Swagger documentation and GitHub CI for automated testing.
+
+
+ CI/CD Pipeline — Docker, AWS, Kubernetes, Jenkins, Sonarqube
+   • Designed and built a complete CI/CD pipeline from scratch, focusing on testing, security checkpoints, and
+
+     automated deployment.
+   • Configured Kubernetes clusters, Docker, and Jenkins, integrating SonarQube for code analysis and Nexus for
+
+     artifact management.
+   • Automated build, testing, and deployment processes with Jenkins pipelines.
+
+   • Implemented security checks, vulnerability scanning, and Role-Based Access Control (RBAC) for controlled access.
+
+
+
+
+Technical Skills
+ Languages: Python, C++, JavaScript
+ Frameworks: Node.js, Express.js
+ DevOps Tools: Git, Docker, Kubernetes, Ansible, Terraform, AWS, Jenkins, Linux, YAML, GitHub Actions, GitLab CI
+ Database: PostgreSQL , MySQL , MongoDB
+
+Achievements
+    • Solved 235+ problems on LeetCode; Achieved a contest rating of 1571
+    • Represented NIT Raipur as Chess Captain in All India Inter-NIT Tournament
+
